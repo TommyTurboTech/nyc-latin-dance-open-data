@@ -1,0 +1,15 @@
+{
+  "title": "NYC and Long Island Latin Dance Events",
+  "id": "<kaggle-username>/nyc-latin-dance-events",
+  "subtitle": "Upcoming salsa and bachata socials, classes and venues, CC BY 4.0",
+  "description": "Upcoming salsa and bachata socials, classes, workshops, live-music nights and congresses across New York City and Long Island, from the NY Latin Dance Directory (https://dance-directory.com). Prices are only those the organizer stated; a missing price is null, never estimated. Times are UTC (convert to America/New_York). Refreshed weekly from https://dance-directory.com/data/upcoming.json, /data/venues.json and /data/scene-report.csv. Attribution: NY Latin Dance Directory (https://dance-directory.com). See README.md for fields and known gaps.",
+  "isPrivate": false,
+  "licenses": [{ "name": "CC-BY-4.0" }],
+  "keywords": ["dance", "music", "new york", "events", "arts and entertainment"],
+  "resources": [
+    { "path": "upcoming.json", "description": "Every upcoming event with time, venue, area, dance style, type and stated price." },
+    { "path": "venues.json", "description": "Venues with an upcoming date, with borough, address, coordinates and upcoming count." },
+    { "path": "scene-report.csv", "description": "Counts and shares by area, dance style and format for the date given." },
+    { "path": "README.md", "description": "Dataset card: fields, method, license and known gaps." }
+  ]
+}

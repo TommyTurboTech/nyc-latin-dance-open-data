@@ -1,0 +1,17 @@
+{
+  "title": "NYC and Long Island Latin Dance Events (snapshot 2026-12-23)",
+  "upload_type": "dataset",
+  "description": "<p>Upcoming salsa and bachata socials, classes, workshops, live-music nights and congresses across New York City and Long Island, from the NY Latin Dance Directory (https://dance-directory.com).</p><p>On 2026-12-23: 254 upcoming dates at 48 venues. Manhattan 105, Queens 48, Long Island 35, Staten Island 29, Bronx 20, Brooklyn 17. Salsa 173, bachata 56, both 25.</p><p>Prices are only those the organizer stated; a missing price is null, never estimated. Times are UTC. Files: upcoming.json, venues.json, scene-report.csv, README.md.</p>",
+  "creators": [{ "name": "Hurd, Tommy", "affiliation": "NY Latin Dance Directory" }],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "2026-12-23",
+  "publication_date": "2026-12-23",
+  "keywords": ["salsa", "bachata", "Latin dance", "New York City", "Long Island", "events", "open data"],
+  "related_identifiers": [
+    { "identifier": "https://dance-directory.com/data/upcoming.json", "relation": "isDerivedFrom", "resource_type": "dataset" },
+    { "identifier": "https://dance-directory.com/data/venues.json", "relation": "isDerivedFrom", "resource_type": "dataset" },
+    { "identifier": "https://dance-directory.com/data/scene-report.csv", "relation": "isDerivedFrom", "resource_type": "dataset" },
+    { "identifier": "https://dance-directory.com/scene-report", "relation": "isDocumentedBy", "resource_type": "other" }
+  ]
+}

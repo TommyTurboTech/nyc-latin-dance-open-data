@@ -1,0 +1,30 @@
+section,label,count,share_pct,as_of_date_et
+summary,total_upcoming_events,254,100,2026-12-23
+summary,active_venues,48,,2026-12-23
+summary,recurring_series,24,,2026-12-23
+area,Manhattan,105,41.3,2026-12-23
+area,Queens,48,18.9,2026-12-23
+area,Long Island,35,13.8,2026-12-23
+area,Staten Island,29,11.4,2026-12-23
+area,Bronx,20,7.9,2026-12-23
+area,Brooklyn,17,6.7,2026-12-23
+style,Salsa,173,68.1,2026-12-23
+style,Bachata,56,22,2026-12-23
+style,Salsa & Bachata,25,9.8,2026-12-23
+format,Classes & Workshops,157,61.8,2026-12-23
+format,Socials,86,33.9,2026-12-23
+format,Live Music & Concerts,9,3.5,2026-12-23
+format,Congresses & Festivals,2,0.8,2026-12-23
+weekday,Sunday,43,16.9,2026-12-23
+weekday,Monday,28,11,2026-12-23
+weekday,Tuesday,28,11,2026-12-23
+weekday,Wednesday,43,16.9,2026-12-23
+weekday,Thursday,28,11,2026-12-23
+weekday,Friday,45,17.7,2026-12-23
+weekday,Saturday,39,15.4,2026-12-23
+pricing,stated_price_listings,153,,2026-12-23
+pricing,free_listings,23,,2026-12-23
+pricing,median_paid_usd,15,,2026-12-23
+pricing,median_night_out_usd,15,,2026-12-23
+pricing,median_drop_in_class_usd,24,,2026-12-23
+pricing,packages_and_passes_listings,55,,2026-12-23
